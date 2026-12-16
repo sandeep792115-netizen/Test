@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="trimmed_audio" path="trimmed/" />
+    <files-path name="test_tones" path="test_tones/" />
+    <cache-path name="shared_cache" path="shared/" />
+</paths>

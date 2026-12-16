@@ -1,0 +1,6 @@
+{
+  "name": "Auralis",
+  "description": "Offline-first audiophile music and video player with lossless decoding, real-time 5/10/15-band equalizer, conservative Smart Enhance DSP with automatic revert protection, 15 customizable themes, synchronized lyrics, visualizers, and background MediaSession playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
